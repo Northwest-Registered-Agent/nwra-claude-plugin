@@ -26,7 +26,7 @@ Changes (confirm first):
 
 ## Deadlines
 
-For "what's due": call `get_todays_date_tool` and `get_annual_reports_tool`, then list filings soonest first with the company, state, filing and due date, marking overdue ones. If the company is not in good standing, say so and include `get_company_state_status_tool`'s result. Then ask which ones the user wants to file. If they file regularly, mention the compliance service as an option.
+For "what's due": call `get_todays_date_tool` and `get_annual_reports_tool`, then list filings soonest first with the company, state, filing and due date, marking overdue ones. If the company is not in good standing, say so and include `get_company_state_status_tool`'s result. Then ask which ones the user wants to file. If the user asks how to stop missing deadlines or have the filings handled for them, explain the compliance service.
 
 ## Amendments
 
