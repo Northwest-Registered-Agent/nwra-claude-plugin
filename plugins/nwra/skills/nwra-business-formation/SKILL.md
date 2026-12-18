@@ -1,6 +1,6 @@
 ---
 name: nwra-business-formation
-description: Use when the user wants to form a new business through Northwest Registered Agent (NWRA) — an LLC, corporation, nonprofit or other entity — or add an EIN, registered agent service, or a new company record to their account. Also covers choosing entity types and NAICS (industry) codes for a filing.
+description: Use when the user wants to form a new business through Northwest Registered Agent (NWRA) — an LLC, corporation, nonprofit or other entity — or add an EIN, registered agent service, or a new company record to their Northwest account, including picking the entity type and NAICS (industry) code for a Northwest formation filing.
 ---
 
 # NWRA business formation
@@ -28,7 +28,7 @@ Changes:
 
 1. Get the state, entity type and business name. Check entity types with `company_entity_catalog_tool`.
 2. Pick the filing option with `list_formation_filing_options_tool` and collect every required field, using `get_filing_field_help_tool` to explain them. Find a NAICS code with `search_naics_codes_tool` if one is needed.
-3. Offer the add-ons the user is likely to need: an EIN and registered agent service.
+3. Ask whether the user already has an EIN and a registered agent for the company. If they don't, explain in a sentence that most businesses need an EIN and every state requires a registered agent, and that Northwest can provide either. Add them only if the user asks.
 4. Show a summary (company, state, entity type, every field, each item and its price) and wait for confirmation.
 5. Create the company if needed, add the items to the cart, show the cart, and only then check out after a second confirmation.
 

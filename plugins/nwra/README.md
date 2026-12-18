@@ -30,6 +30,24 @@ Ask in plain language, for example "when is my Oregon annual report due?" or "se
 
 Claude always shows you a summary, including any cost, and waits for your confirmation before submitting a filing, placing an order, or changing live settings such as DNS.
 
+## Examples
+
+- "When is my Oregon annual report due, and is my company in good standing?"
+- "Form an LLC called Cedar Ridge Consulting in Washington."
+- "Did Northwest receive any documents for my company this month? Summarize anything with a deadline."
+- "Find an available domain for Cedar Ridge Consulting and set up business email on it."
+- "Forward my business phone number to my cell phone."
+
+## Troubleshooting
+
+| Problem | What to do |
+| --- | --- |
+| Install fails with "invalid manifest" | Update Claude Code (`claude update`) and install again. |
+| Claude says the Northwest tools aren't available, or asks you to sign in | Run `/mcp`, select `plugin:nwra:nwra`, and sign in (or authenticate again if your session expired). |
+| `/nwra:` commands don't appear | Run `/plugin` and check that `nwra` is installed and enabled, then restart Claude Code. |
+| A company or order is missing | The plugin only sees the Northwest account you signed in with. Check you used the right account; to switch, clear the authentication in `/mcp` and sign in again. |
+| Something else | Contact [Northwest support](https://www.northwestregisteredagent.com/contact-us) or [open an issue](https://github.com/Northwest-Registered-Agent/nwra-claude-plugin/issues). |
+
 ## Privacy
 
 See the [Northwest Registered Agent privacy policy](https://www.northwestregisteredagent.com/privacy-policy).
